@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="mist">
+<html lang="en" data-theme="dusk">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +11,7 @@
   <meta name="author" content="Joseph Vincen P">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="format-detection" content="telephone=no">
-  <meta name="theme-color" content="#f2f5f7">
+  <meta name="theme-color" content="#151b22">
   <link rel="canonical" href="https://josephvincenp2804.github.io/myprofile/">
   <link rel="alternate" hreflang="en" href="https://josephvincenp2804.github.io/myprofile/">
   <link rel="author" href="humans.txt">
@@ -47,9 +47,9 @@
   <script>
     (function () {
       try {
-        var allowed = ["mist", "sage", "lavender", "dusk"];
-        var saved = localStorage.getItem("jvp-calm-theme");
-        document.documentElement.setAttribute("data-theme", allowed.indexOf(saved) !== -1 ? saved : "mist");
+        var allowed = ["dusk", "mist", "sage", "lavender"];
+        var saved = localStorage.getItem("jvp-theme-v2");
+        document.documentElement.setAttribute("data-theme", allowed.indexOf(saved) !== -1 ? saved : "dusk");
       } catch (e) {}
     })();
   </script>
@@ -159,10 +159,10 @@
       <span id="ist-clock" class="clock-cell" aria-label="Local time in India">--:-- IST</span>
       <div class="theme-switcher" role="group" aria-label="Choose color theme">
         <span class="swatch-label">Theme</span>
-        <button type="button" class="swatch active" data-set-theme="mist" title="Sea Glass Mist" aria-label="Sea Glass Mist theme"></button>
+        <button type="button" class="swatch active" data-set-theme="dusk" title="Nordic Dusk" aria-label="Nordic Dusk dark theme"></button>
+        <button type="button" class="swatch" data-set-theme="mist" title="Sea Glass Mist" aria-label="Sea Glass Mist theme"></button>
         <button type="button" class="swatch" data-set-theme="sage" title="Morning Sage" aria-label="Morning Sage theme"></button>
         <button type="button" class="swatch" data-set-theme="lavender" title="Soft Wisteria" aria-label="Soft Wisteria theme"></button>
-        <button type="button" class="swatch" data-set-theme="dusk" title="Nordic Dusk" aria-label="Nordic Dusk dark theme"></button>
       </div>
       <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
     </div>
@@ -177,10 +177,10 @@
     <div class="mobile-theme-row">
       <span class="swatch-label">Color Theme</span>
       <div class="mobile-swatches" role="group" aria-label="Choose color theme">
-        <button type="button" class="swatch active" data-set-theme="mist" title="Sea Glass Mist" aria-label="Sea Glass Mist theme"></button>
+        <button type="button" class="swatch active" data-set-theme="dusk" title="Nordic Dusk" aria-label="Nordic Dusk dark theme"></button>
+        <button type="button" class="swatch" data-set-theme="mist" title="Sea Glass Mist" aria-label="Sea Glass Mist theme"></button>
         <button type="button" class="swatch" data-set-theme="sage" title="Morning Sage" aria-label="Morning Sage theme"></button>
         <button type="button" class="swatch" data-set-theme="lavender" title="Soft Wisteria" aria-label="Soft Wisteria theme"></button>
-        <button type="button" class="swatch" data-set-theme="dusk" title="Nordic Dusk" aria-label="Nordic Dusk dark theme"></button>
       </div>
     </div>
   </nav>

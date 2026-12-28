@@ -5,8 +5,8 @@
   "start_url": "/myprofile/",
   "scope": "/myprofile/",
   "display": "standalone",
-  "background_color": "#f2f5f7",
-  "theme_color": "#f2f5f7",
+  "background_color": "#151b22",
+  "theme_color": "#151b22",
   "icons": [
     {
       "src": "assets/img/favicon.svg",

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="mist">
+<html lang="en" data-theme="dusk">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,9 +16,9 @@
   <script>
     (function () {
       try {
-        var allowed = ["mist", "sage", "lavender", "dusk"];
-        var saved = localStorage.getItem("jvp-calm-theme");
-        document.documentElement.setAttribute("data-theme", allowed.indexOf(saved) !== -1 ? saved : "mist");
+        var allowed = ["dusk", "mist", "sage", "lavender"];
+        var saved = localStorage.getItem("jvp-theme-v2");
+        document.documentElement.setAttribute("data-theme", allowed.indexOf(saved) !== -1 ? saved : "dusk");
       } catch (e) {}
     })();
   </script>

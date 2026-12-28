@@ -20,7 +20,7 @@
   const themeMeta = document.querySelector('meta[name="theme-color"]');
 
   function applyTheme(theme) {
-    const mode = Object.prototype.hasOwnProperty.call(THEMES, theme) ? theme : "mist";
+    const mode = Object.prototype.hasOwnProperty.call(THEMES, theme) ? theme : "dusk";
     root.setAttribute("data-theme", mode);
     if (themeMeta) themeMeta.setAttribute("content", THEMES[mode]);
     swatches.forEach((btn) => {
@@ -30,14 +30,14 @@
     });
   }
 
-  applyTheme(root.getAttribute("data-theme") || "mist");
+  applyTheme(root.getAttribute("data-theme") || "dusk");
 
   swatches.forEach((btn) => {
     btn.addEventListener("click", () => {
       const next = btn.getAttribute("data-set-theme");
       applyTheme(next);
       try {
-        localStorage.setItem("jvp-calm-theme", next);
+        localStorage.setItem("jvp-theme-v2", next);
       } catch (_) {}
     });
   });
