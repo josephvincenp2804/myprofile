@@ -10,7 +10,7 @@
   <meta name="keywords" content="Joseph Vincen P, Joseph Vincen, josephvincenp2804, Full-Stack Developer, Mobile Developer, Cloud DevOps Developer, Next.js, TypeScript, React, Flutter, React Native, FastAPI, Python, Docker, AWS, Portfolio">
   <meta name="author" content="Joseph Vincen P">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#f3efe7">
+  <meta name="theme-color" content="#faf6ee">
   <link rel="canonical" href="https://josephvincenp2804.github.io/myprofile/">
 
   <!-- Open Graph -->
@@ -43,8 +43,9 @@
   <script>
     (function () {
       try {
+        var allowed = ["paper", "forest", "cobalt", "ink"];
         var saved = localStorage.getItem("jvp-folio-theme");
-        document.documentElement.setAttribute("data-theme", saved === "ink" ? "ink" : "paper");
+        document.documentElement.setAttribute("data-theme", allowed.indexOf(saved) !== -1 ? saved : "paper");
       } catch (e) {}
     })();
   </script>
@@ -144,9 +145,13 @@
 
     <div class="masthead-tools">
       <span id="ist-clock" class="clock-cell" aria-label="Local time in India">--:-- IST</span>
-      <button id="theme-toggle" class="mode-btn" type="button" aria-label="Switch to dark carbon theme">
-        <span id="theme-label">Ink Mode</span>
-      </button>
+      <div class="theme-switcher" role="group" aria-label="Choose color theme">
+        <span class="swatch-label">Theme</span>
+        <button type="button" class="swatch active" data-set-theme="paper" title="Paper &amp; Vermilion" aria-label="Paper and Vermilion theme"></button>
+        <button type="button" class="swatch" data-set-theme="forest" title="Forest &amp; Amber" aria-label="Forest and Amber theme"></button>
+        <button type="button" class="swatch" data-set-theme="cobalt" title="Cobalt Studio" aria-label="Cobalt Studio theme"></button>
+        <button type="button" class="swatch" data-set-theme="ink" title="Midnight Coral" aria-label="Midnight Coral dark theme"></button>
+      </div>
       <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
     </div>
   </header>
@@ -157,6 +162,15 @@
     <a href="#projects"><span>Index</span><span class="accent">02</span></a>
     <a href="#stack"><span>Stack</span><span class="accent">03</span></a>
     <a href="#contact"><span>Contact</span><span class="accent">04</span></a>
+    <div class="mobile-theme-row">
+      <span class="swatch-label">Color Theme</span>
+      <div class="mobile-swatches" role="group" aria-label="Choose color theme">
+        <button type="button" class="swatch active" data-set-theme="paper" title="Paper &amp; Vermilion" aria-label="Paper and Vermilion theme"></button>
+        <button type="button" class="swatch" data-set-theme="forest" title="Forest &amp; Amber" aria-label="Forest and Amber theme"></button>
+        <button type="button" class="swatch" data-set-theme="cobalt" title="Cobalt Studio" aria-label="Cobalt Studio theme"></button>
+        <button type="button" class="swatch" data-set-theme="ink" title="Midnight Coral" aria-label="Midnight Coral dark theme"></button>
+      </div>
+    </div>
   </nav>
 
   <main id="main-content">
@@ -323,12 +337,20 @@
         </aside>
 
         <div>
-          <div class="index-toolbar reveal">
+          <div class="index-controls reveal">
             <div id="project-filters" class="filter-tabs" role="group" aria-label="Filter projects by category"></div>
             <div class="view-switch" role="group" aria-label="Toggle layout view">
               <button id="view-list" type="button" class="view-btn active" aria-pressed="true">Index</button>
               <button id="view-sheet" type="button" class="view-btn" aria-pressed="false">Sheet</button>
             </div>
+          </div>
+
+          <div class="index-search-row reveal">
+            <div class="search-wrap">
+              <label for="project-search" class="skip-link">Search projects</label>
+              <input id="project-search" class="search-input" type="search" placeholder="Search projects or tech (e.g. Docker, Flutter, Python, Vercel)..." autocomplete="off">
+            </div>
+            <span id="result-meta" class="result-meta">Showing 14 works</span>
           </div>
 
           <div id="projects-grid" class="index-list"></div>
@@ -439,6 +461,9 @@
       <span><a href="sitemap.xml">Sitemap</a> · <a href="#top">Top ↑</a></span>
     </div>
   </footer>
+
+  <!-- Floating Back to Top -->
+  <a id="top-btn" href="#top" class="top-btn" aria-label="Back to top">↑ Top</a>
 
   <!-- Scripts -->
   <script src="assets/js/projects.js" defer></script>
