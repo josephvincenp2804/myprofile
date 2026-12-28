@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://josephvincenp2804.github.io/myprofile/sitemap.xml

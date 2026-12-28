@@ -1,0 +1,18 @@
+{
+  "name": "Joseph Vincen P | Full-Stack, Mobile & Cloud Developer",
+  "short_name": "JVP Portfolio",
+  "description": "Portfolio of Joseph Vincen P — Full-Stack, Mobile & Cloud/DevOps developer and creator of PDF11 & IMG11.",
+  "start_url": "/myprofile/",
+  "scope": "/myprofile/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
