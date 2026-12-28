@@ -65,15 +65,6 @@
     });
   }
 
-  /* -------------------- Portrait Error Fallback -------------------- */
-  const portraitImg = document.getElementById("portrait-img");
-  const portraitFrame = document.getElementById("portrait-frame");
-  if (portraitImg && portraitFrame) {
-    portraitImg.addEventListener("error", () => {
-      portraitFrame.classList.add("img-error");
-    });
-  }
-
   /* -------------------- Safe Element Helper -------------------- */
   function el(tag, attrs = {}, children = []) {
     const node = document.createElement(tag);
