@@ -1,36 +1,9 @@
 /* ==========================================================================
    Project Data — Pulled from github.com/josephvincenp2804
-   All curated builds, The 11 Suite flagships, and GitHub archive repos.
+   All curated builds and GitHub archive repositories.
    ========================================================================== */
 
 window.PORTFOLIO_DATA = {
-  flagships: [
-    {
-      id: "pdf11",
-      name: "PDF11",
-      badge: "Flagship Suite",
-      privacy: "100% Client-Side · Zero Storage",
-      accent: "rose",
-      description:
-        "Fast, minimalist, zero-storage PDF suite running completely inside the browser — merge, split, compress, and manipulate documents privately with no file uploads.",
-      tags: ["Next.js", "TypeScript", "Tailwind CSS", "PWA", "Client-Side"],
-      liveUrl: "https://pdf11-gilt.vercel.app",
-      repoUrl: "https://github.com/josephvincenp2804/PDF11",
-    },
-    {
-      id: "img11",
-      name: "IMG11",
-      badge: "Companion Suite",
-      privacy: "100% Client-Side · Zero Storage",
-      accent: "sky",
-      description:
-        "Fast, minimalist, zero-storage browser image suite built as the companion to PDF11 — instant client-side image tooling without upload limits or servers.",
-      tags: ["TypeScript", "Next.js", "Canvas API", "Zero-Storage"],
-      liveUrl: "https://pdf11-gilt.vercel.app/img",
-      repoUrl: "https://github.com/josephvincenp2804/IMG11",
-    },
-  ],
-
   projects: [
     {
       title: "Audit Log Report System",
@@ -166,6 +139,52 @@ window.PORTFOLIO_DATA = {
           url: "https://github.com/josephvincenp2804/pipeline_aws",
           icon: "fa-brands fa-github",
           primary: true,
+        },
+      ],
+    },
+    {
+      title: "PDF11",
+      category: "Tools & Web",
+      icon: "fa-file-pdf",
+      accent: "rose",
+      description:
+        "Minimalist client-side PDF toolkit running directly in the browser for quick document tasks with zero server storage.",
+      tags: ["Next.js", "TypeScript", "Tailwind CSS", "PWA"],
+      links: [
+        {
+          label: "Live App",
+          url: "https://pdf11-gilt.vercel.app",
+          icon: "fa-solid fa-arrow-up-right-from-square",
+          primary: true,
+        },
+        {
+          label: "Code",
+          url: "https://github.com/josephvincenp2804/PDF11",
+          icon: "fa-brands fa-github",
+          primary: false,
+        },
+      ],
+    },
+    {
+      title: "IMG11",
+      category: "Tools & Web",
+      icon: "fa-image",
+      accent: "sky",
+      description:
+        "Lightweight browser-based image processing utility built to run fast and locally in the browser without uploading files.",
+      tags: ["TypeScript", "Next.js", "Canvas API"],
+      links: [
+        {
+          label: "Live App",
+          url: "https://pdf11-gilt.vercel.app/img",
+          icon: "fa-solid fa-arrow-up-right-from-square",
+          primary: true,
+        },
+        {
+          label: "Code",
+          url: "https://github.com/josephvincenp2804/IMG11",
+          icon: "fa-brands fa-github",
+          primary: false,
         },
       ],
     },

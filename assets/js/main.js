@@ -6,7 +6,7 @@
   "use strict";
 
   const root = document.documentElement;
-  const data = window.PORTFOLIO_DATA || { flagships: [], projects: [], archive: [] };
+  const data = window.PORTFOLIO_DATA || { projects: [], archive: [] };
 
   /* -------------------- Theme Toggle -------------------- */
   const themeBtn = document.getElementById("theme-toggle");
@@ -78,61 +78,6 @@
       if (child) node.appendChild(child);
     });
     return node;
-  }
-
-  /* -------------------- Render Flagships (The 11 Suite) -------------------- */
-  const suiteContainer = document.getElementById("suite-grid");
-  if (suiteContainer && Array.isArray(data.flagships)) {
-    data.flagships.forEach((item) => {
-      const btnClass = item.accent === "sky" ? "btn btn-sky btn-sm" : "btn btn-rose btn-sm";
-      const card = el("article", { class: `suite-card reveal ${item.accent === "sky" ? "sky" : ""}` }, [
-        el("div", {}, [
-          el("div", { class: "suite-top" }, [
-            el("span", { class: "suite-badge" }, [
-              el("i", { class: "fa-solid fa-bolt", "aria-hidden": "true" }),
-              document.createTextNode(item.badge),
-            ]),
-            el("span", { class: "suite-privacy", text: item.privacy }),
-          ]),
-          el("h3", { text: item.name }),
-          el("p", { text: item.description }),
-          el(
-            "div",
-            { class: "chips" },
-            item.tags.map((t) => el("span", { class: "chip", text: t }))
-          ),
-        ]),
-        el("div", { class: "suite-actions" }, [
-          el(
-            "a",
-            {
-              href: item.liveUrl,
-              target: "_blank",
-              rel: "noopener noreferrer",
-              class: btnClass,
-            },
-            [
-              el("i", { class: "fa-solid fa-arrow-up-right-from-square", "aria-hidden": "true" }),
-              document.createTextNode(` Launch ${item.name}`),
-            ]
-          ),
-          el(
-            "a",
-            {
-              href: item.repoUrl,
-              target: "_blank",
-              rel: "noopener noreferrer",
-              class: "btn btn-secondary btn-sm",
-            },
-            [
-              el("i", { class: "fa-brands fa-github", "aria-hidden": "true" }),
-              document.createTextNode(" Source Code"),
-            ]
-          ),
-        ]),
-      ]);
-      suiteContainer.appendChild(card);
-    });
   }
 
   /* -------------------- Render Filterable Projects -------------------- */
@@ -252,11 +197,18 @@
   /* -------------------- Live Stats (Graceful Fallback) -------------------- */
   const repoStat = document.getElementById("stat-repos");
   const featuredStat = document.getElementById("stat-featured");
+  const liveStat = document.getElementById("stat-live");
   if (featuredStat) {
-    featuredStat.textContent = String(data.flagships.length + data.projects.length);
+    featuredStat.textContent = String(data.projects.length);
+  }
+  if (liveStat) {
+    const liveCount = data.projects.filter((p) =>
+      p.links.some((l) => /^Live\b/i.test(l.label))
+    ).length;
+    liveStat.textContent = String(liveCount);
   }
   if (repoStat) {
-    repoStat.textContent = `${data.flagships.length + data.projects.length + data.archive.length}+`;
+    repoStat.textContent = `${data.projects.length + data.archive.length}+`;
     fetch("https://api.github.com/users/josephvincenp2804")
       .then((res) => (res.ok ? res.json() : null))
       .then((user) => {

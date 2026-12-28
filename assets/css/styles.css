@@ -856,125 +856,6 @@ button {
 }
 
 /* ==========================================================================
-   Flagship Suite — The 11 Suite
-   ========================================================================== */
-.suite-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  margin-bottom: 64px;
-}
-
-.suite-card {
-  position: relative;
-  overflow: hidden;
-  padding: 32px;
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  border: 1px solid var(--border-strong);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 24px;
-  transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease), border-color 0.28s var(--ease);
-}
-
-.suite-card::before {
-  content: '';
-  position: absolute;
-  inset: 0 0 auto 0;
-  height: 3px;
-  background: var(--accent-rose);
-}
-
-.suite-card.sky::before {
-  background: var(--accent-sky);
-}
-
-.suite-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-glow-rose);
-  border-color: rgba(244, 63, 94, 0.45);
-}
-
-.suite-card.sky:hover {
-  box-shadow: var(--shadow-glow-sky);
-  border-color: rgba(14, 165, 233, 0.45);
-}
-
-.suite-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 14px;
-}
-
-.suite-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 11px;
-  border-radius: var(--radius-full);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  background: var(--accent-rose-soft);
-  color: var(--accent-rose-text);
-}
-
-.suite-card.sky .suite-badge {
-  background: var(--accent-sky-soft);
-  color: var(--accent-sky-text);
-}
-
-.suite-privacy {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--text-muted);
-}
-
-.suite-card h3 {
-  font-family: var(--font-display);
-  font-size: 1.85rem;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  margin-bottom: 10px;
-}
-
-.suite-card p {
-  color: var(--text-secondary);
-  font-size: 0.98rem;
-  margin-bottom: 16px;
-}
-
-.suite-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.btn-rose {
-  background: var(--accent-rose);
-  color: #fff;
-}
-.btn-rose:hover {
-  filter: brightness(1.08);
-  transform: translateY(-2px);
-}
-
-.btn-sky {
-  background: var(--accent-sky);
-  color: #fff;
-}
-.btn-sky:hover {
-  filter: brightness(1.08);
-  transform: translateY(-2px);
-}
-
-/* ==========================================================================
    Filter Bar & Projects Grid
    ========================================================================== */
 .projects-toolbar {
@@ -1365,7 +1246,6 @@ button {
 @media (max-width: 980px) {
   .hero-grid,
   .about-grid,
-  .suite-grid,
   .stack-grid {
     grid-template-columns: 1fr;
   }
