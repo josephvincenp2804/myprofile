@@ -1,0 +1,12 @@
+/* TEAM */
+Developer: Joseph Vincen P
+GitHub: https://github.com/josephvincenp2804
+LinkedIn: https://www.linkedin.com/in/joseph-vincen-p-1a333a2a2
+Site: https://josephvincenp2804.github.io/myprofile/
+
+/* SITE */
+Last update: 2026-12-28
+Language: English
+Standards: HTML5, CSS3, ES6+, JSON-LD
+Typography: Space Grotesk, Instrument Serif, IBM Plex Sans, IBM Plex Mono
+Hosting: GitHub Pages

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="mist">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume — Joseph Vincen P | Full-Stack, Mobile &amp; Cloud/DevOps Developer</title>
+  <meta name="description" content="Printable ATS-friendly developer resume for Joseph Vincen P — Full-Stack, Mobile &amp; Cloud/DevOps Developer.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://josephvincenp2804.github.io/myprofile/resume.html">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        var allowed = ["mist", "sage", "lavender", "dusk"];
+        var saved = localStorage.getItem("jvp-calm-theme");
+        document.documentElement.setAttribute("data-theme", allowed.indexOf(saved) !== -1 ? saved : "mist");
+      } catch (e) {}
+    })();
+  </script>
+
+  <style>
+    :root, [data-theme="mist"] {
+      --bg: #f2f5f7;
+      --paper: #ffffff;
+      --ink: #1a2630;
+      --ink-soft: #2e3f4d;
+      --muted: #526773;
+      --rule: rgba(26, 38, 48, 0.16);
+      --accent: #2c7a7b;
+      --accent-ink: #ffffff;
+    }
+    [data-theme="sage"] {
+      --bg: #f1f4f0; --paper: #ffffff; --ink: #1d2b24; --ink-soft: #304439;
+      --muted: #51665a; --rule: rgba(29, 43, 36, 0.16); --accent: #457659; --accent-ink: #ffffff;
+    }
+    [data-theme="lavender"] {
+      --bg: #f5f4f9; --paper: #ffffff; --ink: #221e33; --ink-soft: #383252;
+      --muted: #5e5878; --rule: rgba(34, 30, 51, 0.16); --accent: #5b54a4; --accent-ink: #ffffff;
+    }
+    [data-theme="dusk"] {
+      --bg: #151b22; --paper: #1c242e; --ink: #e8eef3; --ink-soft: #cad5de;
+      --muted: #96a8b7; --rule: rgba(232, 238, 243, 0.16); --accent: #6eb0d6; --accent-ink: #111820;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'IBM Plex Sans', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 28px 16px 56px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.78rem;
+    }
+
+    .toolbar-actions { display: flex; gap: 10px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.18s, color 0.18s, border-color 0.18s;
+    }
+
+    .btn:hover { background: var(--ink); color: var(--paper); text-decoration: none; }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      padding: clamp(28px, 5vw, 52px);
+    }
+
+    .cv-header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 14px;
+    }
+
+    .cv-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+    }
+
+    .cv-role {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-size: 1.3rem;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+
+    .cv-contact {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--muted);
+      text-align: right;
+      line-height: 1.75;
+    }
+
+    section { margin-bottom: 22px; }
+    section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 5px;
+      margin-bottom: 12px;
+    }
+
+    .summary {
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      line-height: 1.62;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 155px 1fr;
+      gap: 6px 14px;
+      font-size: 0.88rem;
+    }
+
+    .skill-k { font-weight: 600; color: var(--ink); }
+    .skill-v { color: var(--ink-soft); }
+
+    .proj { margin-bottom: 12px; }
+    .proj:last-child { margin-bottom: 0; }
+
+    .proj-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .proj-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .proj-stack {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .proj-desc {
+      font-size: 0.86rem;
+      color: var(--ink-soft);
+      margin-top: 2px;
+    }
+
+    .proj-links {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.72rem;
+      margin-top: 2px;
+    }
+
+    .cv-note {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+      border-top: 1px solid var(--rule);
+      padding-top: 12px;
+      margin-top: 16px;
+    }
+
+    @media (max-width: 640px) {
+      .cv-contact { text-align: left; }
+      .skills-grid { grid-template-columns: 1fr; gap: 2px; }
+      .skill-k { margin-top: 6px; }
+    }
+
+    @media print {
+      @page { margin: 14mm; size: A4; }
+      body { background: #ffffff !important; color: #111111 !important; padding: 0; }
+      .toolbar, .cv-note { display: none !important; }
+      .sheet {
+        max-width: 100%;
+        border: none;
+        padding: 0;
+        background: #ffffff !important;
+      }
+      :root, [data-theme] {
+        --paper: #ffffff;
+        --ink: #111111;
+        --ink-soft: #2a2a2a;
+        --muted: #555555;
+        --rule: #d4d4d4;
+        --accent: #1d5c5d;
+      }
+      a { color: #1d5c5d; text-decoration: none; }
+      .proj { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="./" class="btn">← Back to Portfolio</a>
+    <div class="toolbar-actions">
+      <button type="button" class="btn btn-primary" onclick="window.print()">Download / Print PDF</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="cv-header">
+      <div>
+        <h1 class="cv-name">Joseph Vincen P</h1>
+        <p class="cv-role">Full-Stack, Mobile &amp; Cloud/DevOps Developer</p>
+      </div>
+      <div class="cv-contact">
+        <div><a href="mailto:josephvincenp2804@gmail.com">josephvincenp2804@gmail.com</a></div>
+        <div><a href="https://josephvincenp2804.github.io/myprofile/" target="_blank" rel="noopener noreferrer">josephvincenp2804.github.io/myprofile</a></div>
+        <div><a href="https://github.com/josephvincenp2804" target="_blank" rel="noopener noreferrer">github.com/josephvincenp2804</a></div>
+        <div><a href="https://www.linkedin.com/in/joseph-vincen-p-1a333a2a2" target="_blank" rel="noopener noreferrer">linkedin.com/in/joseph-vincen-p-1a333a2a2</a></div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">
+        Developer building full-stack web applications, cross-platform mobile apps, browser utilities, and containerized cloud APIs. Experienced with TypeScript, React/Next.js, Python (FastAPI/Flask), Flutter, React Native, Docker, Kubernetes, and AWS CI/CD pipelines. Focused on clean architecture, reliability, and practical user experience.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-k">Frontend &amp; Mobile</div>
+        <div class="skill-v">Next.js, React, TypeScript, JavaScript, Tailwind CSS, Vite, React Native (Expo), Flutter, Dart, HTML5, CSS3, PWA</div>
+
+        <div class="skill-k">Backend &amp; Data</div>
+        <div class="skill-v">Python, FastAPI, Flask, Node.js, Express.js, Prisma ORM, PostgreSQL, MongoDB, REST APIs, WebRTC</div>
+
+        <div class="skill-k">Cloud &amp; DevOps</div>
+        <div class="skill-v">Docker, Kubernetes, AWS Amplify, AWS CodeBuild, AWS CodeDeploy, Jenkins CI, TLS &amp; Key Rotation, Microservices, Vercel, GitHub Pages</div>
+
+        <div class="skill-k">Tools &amp; Craft</div>
+        <div class="skill-v">Git, GitHub, Unity, UI/UX Design, Technical SEO, Canvas API</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+
+      <article class="proj">
+        <div class="proj-head">
+          <span class="proj-title">Audit Log Report Generation System</span>
+          <span class="proj-stack">Flutter · Dart · FastAPI · Python</span>
+        </div>
+        <p class="proj-desc">Full-stack compliance reporting platform pairing a cross-platform Flutter app with a FastAPI backend for automated audit log report generation.</p>
+        <div class="proj-links"><a href="https://github.com/josephvincenp2804/Audit-Log-Report-Generation-System" target="_blank" rel="noopener noreferrer">github.com/josephvincenp2804/Audit-Log-Report-Generation-System</a></div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <span class="proj-title">Payment Collection App</span>
+          <span class="proj-stack">React Native · Expo · Express · Prisma · PostgreSQL</span>
+        </div>
+        <p class="proj-desc">Cross-platform loan and EMI tracking mobile application connected to a Node.js/Express REST API backed by Prisma ORM and PostgreSQL.</p>
+        <div class="proj-links">
+          <a href="https://github.com/josephvincenp2804/Payment-App-Frontend" target="_blank" rel="noopener noreferrer">Mobile App</a> ·
+          <a href="https://github.com/josephvincenp2804/Payment-App-Backend" target="_blank" rel="noopener noreferrer">Backend API</a>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <span class="proj-title">Smart E-Commerce Platform</span>
+          <span class="proj-stack">React · Python · Docker · Microservices</span>
+        </div>
+        <p class="proj-desc">Checkout storefront connected to containerized cloud-native microservices handling cart, inventory, payment, and discount workflows.</p>
+        <div class="proj-links">
+          <a href="https://github.com/josephvincenp2804/smart-ecom-r" target="_blank" rel="noopener noreferrer">Frontend</a> ·
+          <a href="https://github.com/josephvincenp2804/smart-ecom-c" target="_blank" rel="noopener noreferrer">Services</a>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <span class="proj-title">Secure Health API</span>
+          <span class="proj-stack">Python · Docker · Jenkins CI · TLS</span>
+        </div>
+        <p class="proj-desc">Containerized Python healthcare API implementing TLS certificates, automated key rotation, Jenkins CI pipelines, and runtime monitoring.</p>
+        <div class="proj-links"><a href="https://github.com/josephvincenp2804/secure-health-api" target="_blank" rel="noopener noreferrer">github.com/josephvincenp2804/secure-health-api</a></div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <span class="proj-title">FeedbackIQ</span>
+          <span class="proj-stack">MongoDB · Express · React · Node.js</span>
+        </div>
+        <p class="proj-desc">Full-stack MERN feedback collection and analytics system built to organize responses and turn user input into actionable insights.</p>
+        <div class="proj-links"><a href="https://github.com/josephvincenp2804/Building-Feedback-Analysis-System" target="_blank" rel="noopener noreferrer">github.com/josephvincenp2804/Building-Feedback-Analysis-System</a></div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <span class="proj-title">Course Platform &amp; AWS CI/CD</span>
+          <span class="proj-stack">React · Vite · AWS Amplify · Kubernetes · Docker</span>
+        </div>
+        <p class="proj-desc">Course dashboard paired with a containerized Python microservice, Kubernetes manifests, AWS CodeBuild/CodeDeploy templates.</p>
+        <div class="proj-links">
+          <a href="https://github.com/josephvincenp2804/course-frontend-joseph" target="_blank" rel="noopener noreferrer">Frontend</a> ·
+          <a href="https://github.com/josephvincenp2804/course-service" target="_blank" rel="noopener noreferrer">Service</a> ·
+          <a href="https://github.com/josephvincenp2804/pipeline_aws" target="_blank" rel="noopener noreferrer">AWS Pipeline</a>
+        </div>
+      </article>
+
+      <article class="proj">
+        <div class="proj-head">
+          <span class="proj-title">Web &amp; Browser Utilities</span>
+          <span class="proj-stack">Next.js · TypeScript · WebRTC · Flask</span>
+        </div>
+        <p class="proj-desc">Shipped browser apps including <strong>PDF11</strong> &amp; <strong>IMG11</strong> (client-side document/image tools), <strong>uzchat</strong> (serverless WebRTC P2P chat), <strong>To-Do Manager</strong>, and <strong>GenCheckPass</strong>.</p>
+        <div class="proj-links">
+          <a href="https://pdf11-gilt.vercel.app" target="_blank" rel="noopener noreferrer">PDF11</a> ·
+          <a href="https://pdf11-gilt.vercel.app/img" target="_blank" rel="noopener noreferrer">IMG11</a> ·
+          <a href="https://josephvincenp2804.github.io/uzchat/" target="_blank" rel="noopener noreferrer">uzchat</a> ·
+          <a href="https://todo-app-coral-seven-85.vercel.app" target="_blank" rel="noopener noreferrer">todo-app</a>
+        </div>
+      </article>
+    </section>
+
+    <p class="cv-note">
+      Tip: Click <strong>Download / Print PDF</strong> above and choose "Save as PDF". Ready to add your Education, Internships, or Experience details? Edit <code>resume.html</code> (hidden automatically when printing).
+    </p>
+  </main>
+</body>
+</html>
