@@ -9,18 +9,18 @@
   const root = document.documentElement;
   const data = window.PORTFOLIO_DATA || { projects: [], archive: [] };
 
-  /* -------------------- 4-Theme Swatch Switcher -------------------- */
+  /* -------------------- 4 Soft, Calm Theme Switcher -------------------- */
   const THEMES = {
-    paper: "#faf6ee",
-    forest: "#eff4ec",
-    cobalt: "#f5f7fc",
-    ink: "#101216",
+    mist: "#f2f5f7",
+    sage: "#f1f4f0",
+    lavender: "#f5f4f9",
+    dusk: "#151b22",
   };
   const swatches = document.querySelectorAll("[data-set-theme]");
   const themeMeta = document.querySelector('meta[name="theme-color"]');
 
   function applyTheme(theme) {
-    const mode = Object.prototype.hasOwnProperty.call(THEMES, theme) ? theme : "paper";
+    const mode = Object.prototype.hasOwnProperty.call(THEMES, theme) ? theme : "mist";
     root.setAttribute("data-theme", mode);
     if (themeMeta) themeMeta.setAttribute("content", THEMES[mode]);
     swatches.forEach((btn) => {
@@ -30,14 +30,14 @@
     });
   }
 
-  applyTheme(root.getAttribute("data-theme") || "paper");
+  applyTheme(root.getAttribute("data-theme") || "mist");
 
   swatches.forEach((btn) => {
     btn.addEventListener("click", () => {
       const next = btn.getAttribute("data-set-theme");
       applyTheme(next);
       try {
-        localStorage.setItem("jvp-folio-theme", next);
+        localStorage.setItem("jvp-calm-theme", next);
       } catch (_) {}
     });
   });
